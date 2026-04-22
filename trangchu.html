@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="manifest" href="manifest.json">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div class="menu-btn" onclick="openMenu()">☰</div>
+<h3>Ngoc Minh</h3>
+</header>
+
+<div id="overlay" class="overlay" onclick="closeMenu()"></div>
+
+<nav id="menu">
+<ul>
+<li><a href="trangchu.html">🏠 Trang chủ</a></li>
+<li><a href="thongtin.html">👤 Thông tin</a></li>
+<li><a href="dichvu.html">💼 Dịch vụ</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<h1>Thiết kế web chuyên nghiệp</h1>
+<p>Hiện đại - chuẩn mobile</p>
+</div>
+<div id="loader">Loading...</div> 
+
+<div class="box">
+<h2>Dịch vụ nổi bật</h2>
+<p>Thiết kế web, hosting, bảo trì</p>
+</div>
+
+<div class="box">
+<h2>Dự án</h2>
+<p>Website bán hàng, portfolio</p>
+</div>
+
+<div class="box">
+<h2>Khách hàng nói gì?</h2>
+<p>"Dịch vụ rất tốt!"</p>
+</div>
+
+<footer>Ngoc Minh Web</footer>
+
+<script>
+function openMenu(){menu.classList.add("active");overlay.classList.add("active")}
+function closeMenu(){menu.classList.remove("active");overlay.classList.remove("active")}
+</script>
+<script>
+window.onload = ()=> {
+  document.getElementById("loader").style.display="none";
+}
+</script>
+<script>
+document.querySelector("form").addEventListener("submit", function(){
+  alert("Gửi thành công!");
+});
+</script>
+</body>
+</html>

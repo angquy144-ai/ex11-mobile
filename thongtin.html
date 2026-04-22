@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="manifest" href="manifest.json">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div class="menu-btn" onclick="openMenu()">☰</div>
+<h3>Thông tin</h3>
+</header>
+
+<div id="overlay" class="overlay" onclick="closeMenu()"></div>
+
+<nav id="menu">
+<ul>
+<li><a href="trangchu.html">🏠 Trang chủ</a></li>
+<li><a href="thongtin.html">👤 Thông tin</a></li>
+<li><a href="dichvu.html">💼 Dịch vụ</a></li>
+</ul>
+</nav>
+
+<div class="box">
+<h2>Giới thiệu</h2>
+<p>10+ năm kinh nghiệm</p>
+</div>
+
+<div class="box">
+<h2>Kỹ năng</h2>
+<p>HTML, CSS, UI/UX</p>
+<div id="loader">Loading...</div>
+</div>
+
+<div class="box">
+<h2>FAQ</h2>
+<p>Hỏi: Giá bao nhiêu?</p>
+<p>Đáp: Tùy yêu cầu</p>
+</div>
+
+<footer>Ngoc Minh Web</footer>
+
+<script>
+function openMenu(){menu.classList.add("active");overlay.classList.add("active")}
+function closeMenu(){menu.classList.remove("active");overlay.classList.remove("active")}
+</script>
+<script>
+window.onload = ()=> {
+  document.getElementById("loader").style.display="none";
+}
+</script>
+<script>
+document.querySelector("form").addEventListener("submit", function(){
+  alert("Gửi thành công!");
+});
+</script>
+</body>
+</html>
